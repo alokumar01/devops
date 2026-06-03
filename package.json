@@ -1,0 +1,24 @@
+{
+  "name": "devops",
+  "version": "1.0.0",
+  "description": "I am learning git and github",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alokumar01/devops.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alokumar01/devops/issues"
+  },
+  "homepage": "https://github.com/alokumar01/devops#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
